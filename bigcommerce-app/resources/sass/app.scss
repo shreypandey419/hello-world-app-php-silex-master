@@ -1,0 +1,27 @@
+// resources/sass/app.scss
+
+// Variables
+$primary: #4B0082; // Indigo
+$secondary: #8A2BE2; // Blue Violet
+$light: #E6E6FA; // Lavender
+$dark: #2F2F2F;
+
+// Bootstrap
+@import '~bootstrap/scss/bootstrap';
+@import '~bootstrap-vue/src/icons.scss';
+
+body {
+    background-color: $light;
+}
+
+.navbar {
+    background-color: $primary !important;
+}
+
+.navbar .navbar-brand, .navbar .nav-link {
+    color: white !important;
+}
+
+.navbar .nav-link:hover {
+    color: $secondary !important;
+}
